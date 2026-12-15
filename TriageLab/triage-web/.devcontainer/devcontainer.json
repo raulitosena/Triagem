@@ -6,18 +6,16 @@
   },
   "workspaceFolder": "/workspace",
   "features": {
-    "ghcr.io/devcontainers/features/docker-in-docker:2": {},
-    "ghcr.io/devcontainers/features/common-utils:2": {}
   },
-  "forwardPorts": [80, 8000, 3306],
-  "postCreateCommand": "php -v && composer -V && node -v && npm -v",
+  "forwardPorts": [
+    80,   // web server
+    8000, // alternative web server
+    3306  // MySQL
+  ], 
+  //"postCreateCommand": "php -v && composer -V && node -v && npm -v",
   "customizations": {
     "vscode": {
       "extensions": [
-        "bmewburn.vscode-intelephense-client",
-        "onecentlin.laravel-blade",
-        "cweijan.vscode-mysql-client2",
-        "esbenp.prettier-vscode"
       ]
     }
   }
